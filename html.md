@@ -27,8 +27,14 @@ this is **ccc** speaking
 
 ## 項目
 
-* item
-* item* item
+* item1
+* item2
+* item3
+* item4
+* item5
+
+1. item
+1. item
 
 ## Table
 
