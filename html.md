@@ -2,7 +2,7 @@
 
 ## Basic
 
-```html
+```css
 <!DOCTYPE html>
 <html>
 <head>
