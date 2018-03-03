@@ -21,7 +21,7 @@ xxxxxx
 
 [youtube](http://tw.youtube.com)
 
-![]{https://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif)
+![](https://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif)
 
 this is **ccc** speaking
 
