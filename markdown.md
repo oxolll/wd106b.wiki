@@ -37,4 +37,4 @@ space*4 + __
 [連結文字](連結網址) or [連結文字][參照標籤] + [參照標籤]:連結網址 "連結標題"
 ```
 [55][ad]  
-[ad]:https://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif "55"
+[ad]: https://www.runoob.com/wp-content/uploads/2013/07/pic_html5.gif "55"
