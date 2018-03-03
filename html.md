@@ -1,6 +1,7 @@
 # HTML
 
 ## Basic
+```
 <!DOCTYPE html>
 <html>
 <head>
