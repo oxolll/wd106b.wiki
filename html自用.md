@@ -1,4 +1,4 @@
-# 基本元素架構  
+# 基本html架構  
 ```html
 <!DOCTYPE html>
 <html>
@@ -84,6 +84,16 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 6.<cite>       -> 引用 , 引證 | <cite> 欲引用文 </cite>
 
 7.<dfn>        -> 定義項目    | <dfn> 文字 </dfn>
+```
+## 鏈結(Link)
+```html
+1.一般鏈結 | <a herf="網址(URL)"> 鏈結文字 </a>
+
+2.圖片鏈結 | <a herf="網址(URL)><img src"網址(URL)" alt="替換文本(非必要)"></a>
+
+3.郵件鏈結 | <a href="email address">鏈結名稱</a>
+
+4.頁面鏈結 | 設定 <a id="提示代號">提示內容</a> 然後加上鏈結 <a herf="#提示代號">鏈結文字</a>
 ```
 # 屬性
 ## 屬性-Informaton
