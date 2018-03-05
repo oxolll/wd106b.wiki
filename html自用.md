@@ -103,7 +103,7 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 ```html
 1.<title> -> df瀏覽器工具欄標題 , 收藏頁面後的標題 , 搜尋結果頁的標題 | <X>文檔標題</X>
 
-2.<style> -> df樣式文件引用地址 , 元素內可渲染文檔 | <style type="value">已屬性渲染文檔</style>
+2.<style> -> df樣式文件引用地址 , 元素內可渲染文檔 | <style type="value">以屬性渲染文檔</style>
 
 3.<meta>  -> df資料僅可用瀏覽器解析 | <meta name="欲df" content="資料"> 
             
