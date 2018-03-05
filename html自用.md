@@ -15,6 +15,10 @@
 
 </html>
 ```
-# 元素
+# 元素標籤
+## Define
+<X> => 起始標籤(opening tag) , </X> => 閉合標籤(closing tag)  
+空元素(empty content) 以opening tag 為開始為結束 --> 即僅有opening tag  
+__良好的原則__ 所有元素都該關閉
 
 # 屬性
