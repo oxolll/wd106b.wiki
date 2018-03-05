@@ -87,9 +87,9 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 ```
 ## 鏈結(Link)
 ```html
-1.一般鏈結 | <a herf="網址(URL)"> 鏈結文字 </a>
+1.一般鏈結 | <a href="網址(URL)"> 鏈結文字 </a>
 
-2.圖片鏈結 | <a herf="網址(URL)><img src"網址(URL)" alt="替換文本(非必要)"></a>
+2.圖片鏈結 | <a href="網址(URL)><img src"網址(URL)" alt="替換文本(非必要)"></a>
 
 3.郵件鏈結 | <a href="email address">鏈結名稱</a>
 
@@ -105,16 +105,17 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 
 2.<style> -> df樣式文件引用地址 , 元素內可渲染文檔 | <style type="value">已屬性渲染文檔</style>
 
-3.<meta> -> df資料僅可用瀏覽器解析 | <meta name="欲df" content="資料"> 
-            設定n秒更新當前頁面 | <meta http-equiv="refresh" content="n秒">
+3.<meta>  -> df資料僅可用瀏覽器解析 | <meta name="欲df" content="資料"> 
+            
+             設定n秒更新當前頁面 | <meta http-equiv="refresh" content="n秒">
 
-4.<link>
+4.<link>  -> df與外部資源關係 , 通常鍵連到樣式表 | <link rel="value" type="value" href="URL">
 
 5.<script>
 
 6.<nonscript>
 
-7.<base>
+7.<base> -> 描述基本的鍵連位置 , 即html默認鏈結 | <base href="URL">
 ```
 # 屬性
 ## 屬性-Informaton
