@@ -22,7 +22,6 @@
 ```
 空元素(empty content) 以opening tag 為開始為結束 --> 即僅有opening tag  
 __良好的原則:__ 所有元素都該關閉  
-```
-HTML 對標籤大小寫不敏感 即<X> = <x>
-```
+HTML 對標籤大小寫不敏感 即<X>=<x>
+
 # 屬性
