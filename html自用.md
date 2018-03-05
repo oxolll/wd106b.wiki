@@ -59,15 +59,31 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 ## 計算機輸出
 ```html
 格式: <X> 內容 </X>
-1.<code> -> 計算機代碼
+1.<code> -> 計算機代碼 ?用途不明
 
-2.<kbd> -> 鍵盤碼
+2.<kbd> -> 鍵盤碼 ?xv
 
-3.<samp> -> 計算機代碼樣本
+3.<samp> -> 計算機代碼樣本 ?用途不明
 
-4.<var> -> 變量
+4.<var> -> 變量 ?用途不明
 
 5.<pre> -> 區內可用空格
+```
+## 引用 ,引文 ,標籤定義
+```html
+1.<abbr> -> 縮寫 | <abbr title="詳細內文"> 簡略文字 </abbr>
+
+2.<address> -> 聯繫資料 | <X> 資料 <X>
+
+3.<bdo> -> 文字方向 | <bdo dir="rtl(右向左) & ltr(左向右)"> 內文 </bdo>
+
+4.<blockquote> -> 長文引用 | <blockquote cite="網址(URL)"> 欲引用內文 </blockquote>
+
+5.<q> -> 短文引用 | <q cite="網址(URL)"> 欲引用文 </q>
+
+6.<cite> -> 引用 , 引證 | <cite> 欲引用文 </cite>
+
+7.<dfn> -> 定義項目 | <dfn> 文字 </dfn>
 ```
 # 屬性
 ## 屬性-Informaton
