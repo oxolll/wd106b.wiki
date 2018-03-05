@@ -105,7 +105,8 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 
 2.<style> -> df樣式文件引用地址 , 元素內可渲染文檔 | <style type="value">已屬性渲染文檔</style>
 
-3.<meta> -> df資料僅可用瀏覽器解析 | <meta name="欲df" content="資料"> , 設定n秒更新當前頁面 | <meta http-equiv="refresh" content="n秒">
+3.<meta> -> df資料僅可用瀏覽器解析 | <meta name="欲df" content="資料"> 
+            設定n秒更新當前頁面 | <meta http-equiv="refresh" content="n秒">
 
 4.<link>
 
