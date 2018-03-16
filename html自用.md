@@ -73,7 +73,7 @@ HTML 對標籤大小寫不敏感 即 <X> = <x>
 ```html
 1.<abbr>       -> 縮寫        |   <abbr title="詳細內文"> 簡略文字 </abbr>
 
-2.<address>    -> 聯繫資料    | <X> 資料 <X>
+2.<address>    -> 聯繫資料    | <X> 資料 </X>
 
 3.<bdo>        -> 文字方向    | <bdo dir="rtl(右向左) & ltr(左向右)"> 內文 </bdo>
 
